@@ -9,7 +9,7 @@ function AddChallenge({onChallengeAdded}) {
     const handleSubmit = async (e) => {
         e.preventDefault();
         try{
-            await axios.post('https://to-do-backend-production-5b39.up.railway.app/challenges',{month,description}); 
+            await axios.post('https://to-do-backend-mki6.onrender.com/challenges',{month,description}); 
         
             setMonth('');
             setDescription('');

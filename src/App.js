@@ -15,7 +15,7 @@ function App() {
 
   const fetchChallenges = async ()=>{
     try{
-      const response = await axios.get('https://to-do-backend-production-5b39.up.railway.app/challenges');
+      const response = await axios.get('https://to-do-backend-mki6.onrender.com/challenges');
       setChallenges(response.data);
     }
     catch(error){
